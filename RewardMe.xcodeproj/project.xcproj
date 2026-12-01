@@ -22,6 +22,12 @@
       ],
     },
     { "path": "ContentView.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "CardsView.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "CardEditor.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "CardDetailView.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "RewardEditor.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "RewardRow.swift", "target-membership": [ "RewardMe/compile-sources" ] },
+    { "path": "ResultsView.swift", "target-membership": [ "RewardMe/compile-sources" ] },
   ],
   "targets": [
     {
