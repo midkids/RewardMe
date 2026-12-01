@@ -21,12 +21,7 @@
         { "path": "<PRODUCTS>/RewardMeTests.xctest", "id": "2C364C1130BE534000167CC2", "type": "wrapper.cfbundle", "index": false },
       ],
     },
-    { "path": "CODEX_PROMPT.md", "target-membership": [ "RewardMe/resources" ] },
     { "path": "ContentView.swift", "target-membership": [ "RewardMe/compile-sources" ] },
-    { "path": "REQUIREMENTS.md", "target-membership": [ "RewardMe/resources" ] },
-    { "path": "SAMPLE_DATA.txt", "target-membership": [ "RewardMe/resources" ] },
-    { "path": "AGENTS.md", "target-membership": [ "RewardMe/resources" ] },
-    { "path": "ACCEPTANCE_TESTS.md", "target-membership": [ "RewardMe/resources" ] },
   ],
   "targets": [
     {
