@@ -10,7 +10,7 @@ struct RewardRow: View {
             if showCard { Text(reward.card?.name ?? "") }
             Text("\(reward.percentage.formatted())%")
             if let conditions = reward.conditions, !conditions.isEmpty { Text(conditions).font(.subheadline) }
-            if !showCard, let year = reward.year, let quarter = reward.quarter { Text("\(year) Q\(quarter)").font(.caption) }
+            if !showCard, let year = reward.year, let quarter = reward.quarter { Text("\(String(year)) Q\(quarter)").font(.caption) }
         }.foregroundStyle(.primary)
     }
 }
