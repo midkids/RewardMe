@@ -11,6 +11,16 @@ struct ContentView: View {
         NavigationStack {
             if ready {
                 List {
+                    Image("RewardEmblem")
+                        .resizable()
+                        .scaledToFit()
+                        .frame(maxWidth: 160)
+                        .clipShape(RoundedRectangle(cornerRadius: 32))
+                        .frame(maxWidth: .infinity)
+                        .listRowBackground(Color.clear)
+                        .listRowSeparator(.hidden)
+                        .accessibilityHidden(true)
+
                     NavigationLink("Credit Cards") { CardsView() }
                     NavigationLink("Rewards") { ResultsView(searching: false) }
                     NavigationLink("Search") { ResultsView(searching: true) }
